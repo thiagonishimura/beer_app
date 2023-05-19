@@ -13,7 +13,8 @@ class BeerAlePage extends StatelessWidget {
         ),
       ),
       body: const Center(
-        child: Text('Beer ale page description', textAlign: TextAlign.center),
+        child:
+            Text('Beer ale page description full', textAlign: TextAlign.center),
       ),
     );
   }

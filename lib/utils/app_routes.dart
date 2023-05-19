@@ -5,4 +5,5 @@ class AppRoutes {
   static const harmony = '/harmony';
   static const extra = '/extra';
   static const beerAlePage = '/beer-ale-page';
+  static const beerLagerPage = '/beer-lager-page';
 }

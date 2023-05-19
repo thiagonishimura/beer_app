@@ -1,0 +1,8 @@
+class AppRoutes {
+  static const layoutPage = '/';
+  static const home = '/home';
+  static const beer = '/beer';
+  static const harmony = '/harmony';
+  static const extra = '/extra';
+  static const beerAlePage = '/beer-ale-page';
+}

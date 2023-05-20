@@ -1,3 +1,4 @@
+import 'package:beer_app/page_content/beer_lager_content.dart';
 import 'package:flutter/material.dart';
 
 class BeerLagerPage extends StatelessWidget {
@@ -9,12 +10,10 @@ class BeerLagerPage extends StatelessWidget {
       appBar: AppBar(
         title: const Padding(
           padding: EdgeInsets.symmetric(horizontal: 75),
-          child: Text('Beer lager page'),
+          child: Text('Cervejas Lager'),
         ),
       ),
-      body: const Center(
-        child: Text('Beer lager page description', textAlign: TextAlign.center),
-      ),
+      body: const BeerLagerContent(),
     );
   }
 }

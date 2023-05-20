@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:beer_app/page_content/beer_ale_content.dart';
 
 class BeerAlePage extends StatelessWidget {
   const BeerAlePage({super.key});
@@ -9,12 +10,10 @@ class BeerAlePage extends StatelessWidget {
       appBar: AppBar(
         title: const Padding(
           padding: EdgeInsets.symmetric(horizontal: 75),
-          child: Text('Beer ale page'),
+          child: Text('Cervejas Ale'),
         ),
       ),
-      body: const Center(
-        child: Text('Beer ale page description', textAlign: TextAlign.center),
-      ),
+      body: const BeerAleContent(),
     );
   }
 }

@@ -16,7 +16,7 @@ class BeerContent extends StatelessWidget {
               footer: Container(
                 alignment: Alignment.center,
                 height: 40,
-                color: Colors.black38,
+                color: Colors.black87,
                 child: Text(
                   'Cervejas Ale',
                   textAlign: TextAlign.center,
@@ -49,7 +49,7 @@ class BeerContent extends StatelessWidget {
               footer: Container(
                 alignment: Alignment.center,
                 height: 40,
-                color: Colors.black38,
+                color: Colors.black87,
                 child: Text(
                   'Cervejas Lager',
                   textAlign: TextAlign.center,
@@ -82,7 +82,7 @@ class BeerContent extends StatelessWidget {
               footer: Container(
                 alignment: Alignment.center,
                 height: 40,
-                color: Colors.black38,
+                color: Colors.black87,
                 child: Text(
                   'Cervejas Lambic',
                   textAlign: TextAlign.center,
@@ -97,7 +97,7 @@ class BeerContent extends StatelessWidget {
                 splashColor: Colors.blue.withAlpha(30),
                 onTap: () {
                   Navigator.of(context).pushNamed(
-                    AppRoutes.beerAlePage,
+                    AppRoutes.beerLambicPage,
                   );
                 },
                 child: Image.asset(

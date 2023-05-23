@@ -64,9 +64,11 @@ class BeerLagerContent extends StatelessWidget {
               ),
             ),
           ),
-          Card(
-            elevation: 10.0,
-            child: Image.asset('assets/beerLagerPage02.png'),
+          InteractiveViewer(
+            child: Card(
+              elevation: 10.0,
+              child: Image.asset('assets/beerLagerPage02.png'),
+            ),
           ),
           const Text(
             "Tipos de cerveja da família Lager",

@@ -10,6 +10,8 @@ dependencies:
   flutter:
     sdk: flutter
   readmore: ^2.2.0
+  full_screen_image: ^2.0.0
+  lottie: ^2.3.2
 
 dev_dependencies:
   flutter_test:
@@ -31,3 +33,7 @@ flutter:
     - assets/beerLagerPage02.png
     - assets/beerLambicPage01.jpg
     - assets/beerLambicPage02.jpg
+    - assets/harmonyPage01.png
+    - assets/harmonyPage02.jpg
+    - assets/top_10_brasil.jpg
+    - lib/json/splash_screen.json

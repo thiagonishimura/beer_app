@@ -29,7 +29,7 @@ class _HomeState extends State<LayoutPage> {
       appBar: AppBar(
         title: const Padding(
           padding: EdgeInsets.only(left: 130),
-          child: Text('Beer somelier'),
+          child: Text('Beer sommelier'),
         ),
         actions: [
           DropdownButtonHideUnderline(

@@ -64,9 +64,11 @@ class BeerAleContent extends StatelessWidget {
               ),
             ),
           ),
-          Card(
-            elevation: 10.0,
-            child: Image.asset('assets/beerAlePage02.png'),
+          InteractiveViewer(
+            child: Card(
+              elevation: 10.0,
+              child: Image.asset('assets/beerAlePage02.png'),
+            ),
           ),
           const Text(
             "Tipos de cerveja da família Ale",

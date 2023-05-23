@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:full_screen_image/full_screen_image.dart';
 import 'package:readmore/readmore.dart';
 
 class HomeContent extends StatelessWidget {
@@ -36,9 +37,14 @@ class HomeContent extends StatelessWidget {
             ),
           ),
         ),
-        Card(
-          elevation: 10.0,
-          child: Image.asset('assets/table01.PNG'),
+        FullScreenWidget(
+          disposeLevel: DisposeLevel.High,
+          child: InteractiveViewer(
+            child: Card(
+              elevation: 10.0,
+              child: Image.asset('assets/table01.PNG'),
+            ),
+          ),
         ),
         Container(
           padding: const EdgeInsets.all(8),
@@ -63,9 +69,14 @@ class HomeContent extends StatelessWidget {
             ),
           ),
         ),
-        Card(
-          elevation: 10.0,
-          child: Image.asset('assets/table02.jpg'),
+        FullScreenWidget(
+          disposeLevel: DisposeLevel.High,
+          child: InteractiveViewer(
+            child: Card(
+              elevation: 10.0,
+              child: Image.asset('assets/table02.jpg'),
+            ),
+          ),
         ),
         const Text(
           'Os principais tipos de cerveja pertencem a famílias diferentes, de acordo com a sua fermentação',

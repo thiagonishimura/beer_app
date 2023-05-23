@@ -6,6 +6,7 @@ import 'package:beer_app/page/beer_lambic_page.dart';
 import 'package:beer_app/page/extra.dart';
 import 'package:beer_app/page/harmony.dart';
 import 'package:beer_app/page/home.dart';
+import 'package:beer_app/page_content/splash_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:beer_app/utils/app_routes.dart';
 
@@ -36,6 +37,7 @@ class MainApp extends StatelessWidget {
         AppRoutes.beerAlePage: (ctx) => const BeerAlePage(),
         AppRoutes.beerLagerPage: (ctx) => const BeerLagerPage(),
         AppRoutes.beerLambicPage: (ctx) => const BeerLambicPage(),
+        AppRoutes.splashScreen: (ctx) => const SplashScreen(),
       },
     );
   }

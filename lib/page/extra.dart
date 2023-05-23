@@ -1,3 +1,4 @@
+import 'package:beer_app/page_content/extra_content.dart';
 import 'package:flutter/material.dart';
 
 class Extra extends StatefulWidget {
@@ -11,12 +12,7 @@ class _ExtraState extends State<Extra> {
   @override
   Widget build(BuildContext context) {
     return const Scaffold(
-      body: Center(
-        child: Text(
-          'Extra screen',
-          style: TextStyle(fontSize: 40),
-        ),
-      ),
+      body: ExtraContent(),
     );
   }
 }

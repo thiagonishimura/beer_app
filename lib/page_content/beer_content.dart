@@ -97,7 +97,7 @@ class BeerContent extends StatelessWidget {
                 splashColor: Colors.blue.withAlpha(30),
                 onTap: () {
                   Navigator.of(context).pushNamed(
-                    AppRoutes.beerLambicPage,
+                    AppRoutes.splashScreen,
                   );
                 },
                 child: Image.asset(

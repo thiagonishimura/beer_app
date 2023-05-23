@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:full_screen_image/full_screen_image.dart';
 import 'package:readmore/readmore.dart';
 
 class HarmonyContent extends StatelessWidget {
@@ -48,36 +49,24 @@ class HarmonyContent extends StatelessWidget {
               ),
             ),
           ),
-          Card(
-            elevation: 10.0,
-            child: Image.asset('assets/beerLagerPage01.jpg'),
-          ),
-          Container(
-            padding: const EdgeInsets.all(8),
-            child: ReadMoreText(
-              content2,
-              trimLines: 3,
-              textAlign: TextAlign.justify,
-              trimMode: TrimMode.Line,
-              trimCollapsedText: " Mostrar mais",
-              trimExpandedText: " Mostrar menos",
-              lessStyle: TextStyle(
-                fontWeight: FontWeight.bold,
-                color: Theme.of(context).colorScheme.primary,
-              ),
-              moreStyle: TextStyle(
-                fontWeight: FontWeight.bold,
-                color: Theme.of(context).colorScheme.primary,
-              ),
-              style: const TextStyle(
-                fontSize: 16,
-                height: 2,
+          FullScreenWidget(
+            disposeLevel: DisposeLevel.High,
+            child: InteractiveViewer(
+              child: Card(
+                elevation: 10.0,
+                child: Image.asset('assets/harmonyPage01.png'),
               ),
             ),
           ),
-          Card(
-            elevation: 10.0,
-            child: Image.asset('assets/beerLagerPage02.png'),
+          const SizedBox(height: 10),
+          FullScreenWidget(
+            disposeLevel: DisposeLevel.High,
+            child: InteractiveViewer(
+              child: Card(
+                elevation: 10.0,
+                child: Image.asset('assets/harmonyPage02.jpg'),
+              ),
+            ),
           ),
           const Text(
             "Tipos de cerveja da família Lager",

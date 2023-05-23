@@ -97,7 +97,7 @@ class BeerContent extends StatelessWidget {
                 splashColor: Colors.blue.withAlpha(30),
                 onTap: () {
                   Navigator.of(context).pushNamed(
-                    AppRoutes.splashScreen,
+                    AppRoutes.beerLambicPage,
                   );
                 },
                 child: Image.asset(
@@ -110,37 +110,5 @@ class BeerContent extends StatelessWidget {
         ],
       ),
     );
-
-    // return Card(
-    //   clipBehavior: Clip.hardEdge,
-    //   child: Stack(
-    //     children: [
-    //       InkWell(
-    //         splashColor: Colors.blue.withAlpha(30),
-    //         onTap: () {
-    //           Navigator.of(context).pushNamed(
-    //             AppRoutes.beerAlePage,
-    //           );
-    //         },
-    //         child: Image.asset(
-    //           'assets/ale_beer.jpg',
-    //           fit: BoxFit.cover,
-    //         ),
-    //       ),
-    //       Container(
-    //         alignment: Alignment.bottomCenter,
-    //         child: const Text(
-    //           'Cerveja Ale',
-    //           style: TextStyle(
-    //             fontWeight: FontWeight.bold,
-    //             color: Colors.white,
-    //             fontSize: 20,
-    //           ),
-    //           textAlign: TextAlign.center,
-    //         ),
-    //       ),
-    //     ],
-    //   ),
-    // );
   }
 }

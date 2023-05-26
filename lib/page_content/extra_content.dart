@@ -160,7 +160,7 @@ class ExtraContent extends StatelessWidget {
                     height: 40,
                     color: Colors.black87,
                     child: Text(
-                      'Cervejas Ale',
+                      'Teste',
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: Theme.of(context).colorScheme.secondary,
@@ -173,7 +173,7 @@ class ExtraContent extends StatelessWidget {
                     splashColor: Colors.blue.withAlpha(30),
                     onTap: () {
                       Navigator.of(context).pushNamed(
-                        AppRoutes.beerAlePage,
+                        AppRoutes.extraTeste,
                       );
                     },
                     child: ClipRRect(

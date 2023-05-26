@@ -27,10 +27,8 @@ class _HomeState extends State<LayoutPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Padding(
-          padding: EdgeInsets.only(left: 130),
-          child: Text('Beer sommelier'),
-        ),
+        centerTitle: true,
+        title: const Text('Beer sommelier'),
         actions: [
           DropdownButtonHideUnderline(
             child: DropdownButton(

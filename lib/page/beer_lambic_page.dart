@@ -8,10 +8,8 @@ class BeerLambicPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Padding(
-          padding: EdgeInsets.symmetric(horizontal: 60),
-          child: Text('Cervejas Lambic'),
-        ),
+        centerTitle: true,
+        title: const Text('Cervejas Lambic'),
       ),
       body: const BeerLambicContent(),
     );

@@ -8,10 +8,8 @@ class BeerLagerPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Padding(
-          padding: EdgeInsets.symmetric(horizontal: 75),
-          child: Text('Cervejas Lager'),
-        ),
+        centerTitle: true,
+        title: const Text('Cervejas Lager'),
       ),
       body: const BeerLagerContent(),
     );

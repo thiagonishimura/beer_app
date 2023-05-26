@@ -1,5 +1,6 @@
 class AppRoutes {
   static const splashScreen = '/';
+  static const layoutPage = '/layout-page';
   static const home = '/home';
   static const beer = '/beer';
   static const harmony = '/harmony';
@@ -7,5 +8,5 @@ class AppRoutes {
   static const beerAlePage = '/beer-ale-page';
   static const beerLagerPage = '/beer-lager-page';
   static const beerLambicPage = '/beer-lambic-page';
-  static const layoutPage = '/layout-page';
+  static const extraTeste = '/teste-page';
 }

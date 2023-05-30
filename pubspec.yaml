@@ -39,3 +39,6 @@ flutter:
     - assets/top_10_brasil.jpg
     - lib/json/splash_screen.json
     - assets/beer_glass.png
+    - assets/DadoBierWeiss.png
+    - assets/cor.png
+    - assets/temperatura.png

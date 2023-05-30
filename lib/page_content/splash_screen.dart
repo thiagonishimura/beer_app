@@ -14,7 +14,7 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   void initState() {
     Future.delayed(
-      const Duration(seconds: 6),
+      const Duration(seconds: 7),
       () {
         Navigator.pushReplacement(context,
             MaterialPageRoute(builder: (context) => const LayoutPage()));

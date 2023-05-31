@@ -16,7 +16,7 @@ class BeerContent extends StatelessWidget {
               footer: Container(
                 alignment: Alignment.center,
                 height: 40,
-                color: Colors.black87,
+                color: Colors.black54,
                 child: Text(
                   'Cervejas Ale',
                   textAlign: TextAlign.center,
@@ -49,7 +49,7 @@ class BeerContent extends StatelessWidget {
               footer: Container(
                 alignment: Alignment.center,
                 height: 40,
-                color: Colors.black87,
+                color: Colors.black54,
                 child: Text(
                   'Cervejas Lager',
                   textAlign: TextAlign.center,
@@ -82,7 +82,7 @@ class BeerContent extends StatelessWidget {
               footer: Container(
                 alignment: Alignment.center,
                 height: 40,
-                color: Colors.black87,
+                color: Colors.black54,
                 child: Text(
                   'Cervejas Lambic',
                   textAlign: TextAlign.center,

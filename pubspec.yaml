@@ -38,7 +38,12 @@ flutter:
     - assets/harmonyPage02.jpg
     - assets/top_10_brasil.jpg
     - lib/json/splash_screen.json
-    - assets/beer_glass.png
     - assets/DadoBierWeiss.png
+    
     - assets/cor.png
     - assets/temperatura.png
+    - assets/amargor.png
+    - assets/aparencia.png
+    - assets/aroma.png
+    - assets/teorAlcoolico.png
+    - assets/harmonizacao.png

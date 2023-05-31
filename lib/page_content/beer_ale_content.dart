@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:readmore/readmore.dart';
 
+import '../utils/app_routes.dart';
+
 class BeerAleContent extends StatelessWidget {
   const BeerAleContent({super.key});
 
@@ -75,6 +77,39 @@ class BeerAleContent extends StatelessWidget {
             textAlign: TextAlign.center,
           ),
           const SizedBox(height: 30),
+          Column(
+            children: [
+              Padding(
+                padding: const EdgeInsets.all(8.0),
+                child: ListTile(
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  tileColor: Theme.of(context).colorScheme.secondary,
+                  leading: Positioned(
+                    child: Image.asset(
+                      'assets/aparencia.png',
+                      height: 50,
+                    ),
+                  ),
+                  title: Text(
+                    'Wheat Beer ou Weiss',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      color: Theme.of(context).colorScheme.primary,
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  onTap: () {
+                    Navigator.of(context).pushNamed(
+                      AppRoutes.weissContent,
+                    );
+                  },
+                ),
+              ),
+            ],
+          ),
         ],
       ),
     );

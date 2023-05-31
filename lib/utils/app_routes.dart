@@ -8,5 +8,6 @@ class AppRoutes {
   static const beerAlePage = '/beer-ale-page';
   static const beerLagerPage = '/beer-lager-page';
   static const beerLambicPage = '/beer-lambic-page';
-  static const extraTeste = '/teste-page';
+  static const weissContent = '/ale/weiss';
+  static const dadoBierWeiss = '/ale/weiss/dado-bier-weiss';
 }

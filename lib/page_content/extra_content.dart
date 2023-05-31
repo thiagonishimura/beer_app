@@ -173,7 +173,7 @@ class ExtraContent extends StatelessWidget {
                     splashColor: Colors.blue.withAlpha(30),
                     onTap: () {
                       Navigator.of(context).pushNamed(
-                        AppRoutes.extraTeste,
+                        AppRoutes.extra,
                       );
                     },
                     child: ClipRRect(

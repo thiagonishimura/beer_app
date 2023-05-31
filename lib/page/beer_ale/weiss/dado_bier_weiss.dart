@@ -1,15 +1,20 @@
-import 'package:beer_app/model/model_beer.dart';
-import 'package:beer_app/model/model_beer_ale/dado_beer_weiss.dart';
+import 'package:beer_app/model/model_beer_data/amargor.dart';
+import 'package:beer_app/model/model_beer_data/aparencia.dart';
+import 'package:beer_app/model/model_beer_data/aroma.dart';
+import 'package:beer_app/model/model_beer_data/coloracao.dart';
+import 'package:beer_app/model/model_beer_ale/dado_beer_weiss-data.dart';
+import 'package:beer_app/model/model_beer_data/harmonizacao.dart';
+import 'package:beer_app/model/model_beer_data/temperatura.dart';
+import 'package:beer_app/model/model_beer_data/teorAlcoolico.dart';
 import 'package:flutter/material.dart';
-import 'package:percent_indicator/percent_indicator.dart';
 
-class ExtraTestePage extends StatelessWidget {
+class DadoBierWeiss extends StatelessWidget {
   final Animation<double>? animation;
-  const ExtraTestePage({super.key, this.animation});
+  const DadoBierWeiss({super.key, this.animation});
 
   @override
   Widget build(BuildContext context) {
-    DadoBeerWeiss beer = DadoBeerWeiss();
+    DadoBeerWeissData beer = DadoBeerWeissData();
     return Scaffold(
       backgroundColor: Colors.brown.shade200,
       body: SingleChildScrollView(
@@ -67,7 +72,13 @@ class ExtraTestePage extends StatelessWidget {
                         const SizedBox(
                           height: 7,
                         ),
-                        ModelBeer(),
+                        Coloracao(),
+                        Temperatura(),
+                        Amargor(),
+                        Aparencia(),
+                        Aroma(),
+                        TeorAlcoolico(),
+                        Harmonizacao(),
                       ],
                     ),
                   ),

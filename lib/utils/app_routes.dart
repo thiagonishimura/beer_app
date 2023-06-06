@@ -1,14 +1,19 @@
 class AppRoutes {
   static const splashScreen = '/';
   static const layoutPage = '/layout-page';
+
   static const home = '/home';
   static const beer = '/beer';
   static const harmony = '/harmony';
   static const extra = '/extra';
+
   static const beerAlePage = '/beer-ale-page';
   static const beerLagerPage = '/beer-lager-page';
   static const beerLambicPage = '/beer-lambic-page';
+
   static const weissContent = '/ale/weiss';
+  static const paleAleContent = '/ale/pale-ale';
+
   static const dadoBierWeiss = '/ale/weiss/dado-bier-weiss';
   static const schornsteinWeiss = '/ale/weiss/schornstein-weiss';
   static const heiligeWeissbier = '/ale/weiss/heilige-weissbier';

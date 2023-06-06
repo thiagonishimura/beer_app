@@ -2,7 +2,8 @@ import 'package:beer_app/layout_page.dart';
 import 'package:beer_app/page/beer.dart';
 import 'package:beer_app/page/beer_ale/weiss/dado_bier_weiss.dart';
 import 'package:beer_app/page/beer_ale/weiss/schornstein_weiss.dart';
-import 'package:beer_app/page/beer_ale/weiss_content.dart';
+import 'package:beer_app/page_content/pale_ale_content.dart';
+import 'package:beer_app/page_content/weiss_content.dart';
 import 'package:beer_app/page/beer_ale_page.dart';
 import 'package:beer_app/page/beer_lager_page.dart';
 import 'package:beer_app/page/beer_lambic_page.dart';
@@ -36,17 +37,22 @@ class MainApp extends StatelessWidget {
       routes: {
         AppRoutes.splashScreen: (ctx) => const SplashScreen(),
         AppRoutes.layoutPage: (ctx) => const LayoutPage(),
+        //abas menu inferior
         AppRoutes.home: (ctx) => const Home(),
         AppRoutes.beer: (ctx) => const Beer(),
         AppRoutes.harmony: (ctx) => const Harmony(),
         AppRoutes.extra: (ctx) => const Extra(),
+        //paginas beer
         AppRoutes.beerAlePage: (ctx) => const BeerAlePage(),
         AppRoutes.beerLagerPage: (ctx) => const BeerLagerPage(),
         AppRoutes.beerLambicPage: (ctx) => const BeerLambicPage(),
+        //paginas weiss
         AppRoutes.weissContent: (ctx) => const WeissContent(),
         AppRoutes.dadoBierWeiss: (ctx) => const DadoBierWeiss(),
         AppRoutes.schornsteinWeiss: (ctx) => const SchornsteinWeiss(),
         AppRoutes.heiligeWeissbier: (ctx) => const HeiligeWeissbier(),
+        //paginas Pale Ale
+        AppRoutes.paleAleContent: (ctx) => const PaleAleContent(),
       },
     );
   }

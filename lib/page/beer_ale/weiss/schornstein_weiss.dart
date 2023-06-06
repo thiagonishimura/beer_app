@@ -20,7 +20,7 @@ class SchornsteinWeiss extends StatelessWidget {
                 width: 500,
                 height: 500,
                 child: Image.asset(
-                  '$beer.urlImagem',
+                  beer.urlImagem,
                 ),
               ),
             ),
@@ -40,7 +40,7 @@ class SchornsteinWeiss extends StatelessWidget {
                 elevation: 8,
                 child: SizedBox(
                   width: 400,
-                  height: 500,
+                  height: 430,
                   child: Padding(
                     padding: const EdgeInsets.all(10),
                     child: Column(
@@ -51,8 +51,7 @@ class SchornsteinWeiss extends StatelessWidget {
                             top: 7,
                           ),
                           child: Text(
-                            // ignore: unnecessary_string_interpolations
-                            '${beer.nome}',
+                            beer.nome,
                             style: const TextStyle(
                               color: Colors.white,
                               fontSize: 30,
@@ -107,7 +106,7 @@ class Coloracao extends StatelessWidget {
               child: Row(
                 children: [
                   Image.asset(
-                    '$beer.coloracaoIcon',
+                    beer.coloracaoIcon,
                     height: 30,
                   ),
                 ],
@@ -126,14 +125,14 @@ class Coloracao extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    '$beer.coloracao',
+                    beer.coloracao,
                   ),
                   LinearPercentIndicator(
                     width: 50.0,
                     lineHeight: 20.0,
                     percent: 1,
                     backgroundColor: Colors.grey,
-                    progressColor: Colors.amber,
+                    progressColor: Colors.amber.shade700,
                     animation: true,
                     barRadius: const Radius.circular(50),
                   ),
@@ -167,7 +166,7 @@ class Temperatura extends StatelessWidget {
               child: Row(
                 children: [
                   Image.asset(
-                    '$beer.temperaturaIdelIcon',
+                    beer.temperaturaIdelIcon,
                     height: 30,
                   ),
                 ],
@@ -186,7 +185,7 @@ class Temperatura extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    '$beer.temperaturaIdel',
+                    beer.temperaturaIdel,
                   ),
                 ],
               ),
@@ -218,7 +217,7 @@ class Amargor extends StatelessWidget {
               child: Row(
                 children: [
                   Image.asset(
-                    '$beer.amargorIcon',
+                    beer.amargorIcon,
                     height: 30,
                   ),
                 ],
@@ -237,7 +236,7 @@ class Amargor extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    '$beer.amargor',
+                    beer.amargor,
                   ),
                 ],
               ),
@@ -269,7 +268,7 @@ class Aparencia extends StatelessWidget {
               child: Row(
                 children: [
                   Image.asset(
-                    '$beer.aparenciaIcon',
+                    beer.aparenciaIcon,
                     height: 30,
                   ),
                 ],
@@ -288,7 +287,7 @@ class Aparencia extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    '$beer.aparencia',
+                    beer.aparencia,
                   ),
                 ],
               ),
@@ -320,7 +319,7 @@ class Aroma extends StatelessWidget {
               child: Row(
                 children: [
                   Image.asset(
-                    '$beer.aromasIcon',
+                    beer.aromasIcon,
                     height: 30,
                   ),
                 ],
@@ -339,7 +338,7 @@ class Aroma extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    '$beer.aromas',
+                    beer.aromas,
                   ),
                 ],
               ),
@@ -371,7 +370,7 @@ class TeorAlcoolico extends StatelessWidget {
               child: Row(
                 children: [
                   Image.asset(
-                    '$beer.teorAlcoolicoIcon',
+                    beer.teorAlcoolicoIcon,
                     height: 30,
                   ),
                 ],
@@ -390,7 +389,7 @@ class TeorAlcoolico extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    '$beer.teorAlcoolico',
+                    beer.teorAlcoolico,
                   ),
                 ],
               ),
@@ -422,7 +421,7 @@ class Harmonizacao extends StatelessWidget {
               child: Row(
                 children: [
                   Image.asset(
-                    '$beer.harmonizacaoIcon',
+                    beer.harmonizacaoIcon,
                     height: 30,
                   ),
                 ],
@@ -440,10 +439,13 @@ class Harmonizacao extends StatelessWidget {
                       fontSize: 16,
                     ),
                   ),
-                  Text(
-                    '$beer.harmonizacao',
-                  ),
                 ],
+              ),
+            ),
+            Center(
+              child: Text(
+                beer.harmonizacao,
+                textAlign: TextAlign.center,
               ),
             ),
           ],

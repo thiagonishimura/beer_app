@@ -11,4 +11,5 @@ class AppRoutes {
   static const weissContent = '/ale/weiss';
   static const dadoBierWeiss = '/ale/weiss/dado-bier-weiss';
   static const schornsteinWeiss = '/ale/weiss/schornstein-weiss';
+  static const heiligeWeissbier = '/ale/weiss/heilige-weissbier';
 }

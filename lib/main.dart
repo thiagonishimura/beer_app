@@ -13,6 +13,8 @@ import 'package:beer_app/page_content/splash_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:beer_app/utils/app_routes.dart';
 
+import 'page/beer_ale/weiss/heilige_weissbier.dart';
+
 void main() {
   runApp(const MainApp());
 }
@@ -44,6 +46,7 @@ class MainApp extends StatelessWidget {
         AppRoutes.weissContent: (ctx) => const WeissContent(),
         AppRoutes.dadoBierWeiss: (ctx) => const DadoBierWeiss(),
         AppRoutes.schornsteinWeiss: (ctx) => const SchornsteinWeiss(),
+        AppRoutes.heiligeWeissbier: (ctx) => const HeiligeWeissbier(),
       },
     );
   }

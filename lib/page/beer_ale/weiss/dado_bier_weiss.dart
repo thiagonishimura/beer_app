@@ -40,7 +40,7 @@ class DadoBierWeiss extends StatelessWidget {
                 elevation: 8,
                 child: SizedBox(
                   width: 400,
-                  height: 500,
+                  height: 430,
                   child: Padding(
                     padding: const EdgeInsets.all(10),
                     child: Column(
@@ -439,10 +439,13 @@ class Harmonizacao extends StatelessWidget {
                       fontSize: 16,
                     ),
                   ),
-                  Text(
-                    beer.harmonizacao,
-                  ),
                 ],
+              ),
+            ),
+            Center(
+              child: Text(
+                beer.harmonizacao,
+                textAlign: TextAlign.center,
               ),
             ),
           ],

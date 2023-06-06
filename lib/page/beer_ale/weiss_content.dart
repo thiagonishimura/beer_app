@@ -110,6 +110,39 @@ class WeissContent extends StatelessWidget {
                     },
                   ),
                 ),
+                Padding(
+                  padding: const EdgeInsets.only(
+                    top: 5,
+                    left: 8,
+                    right: 8,
+                  ),
+                  child: ListTile(
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    tileColor: Theme.of(context).colorScheme.secondary,
+                    leading: Positioned(
+                      child: Image.asset(
+                        'assets/heilige_weissbier.png',
+                        height: 50,
+                      ),
+                    ),
+                    title: Text(
+                      'Heilige Weissbier',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        color: Theme.of(context).colorScheme.primary,
+                        fontSize: 20,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    onTap: () {
+                      Navigator.of(context).pushNamed(
+                        AppRoutes.heiligeWeissbier,
+                      );
+                    },
+                  ),
+                ),
               ],
             ),
           ],

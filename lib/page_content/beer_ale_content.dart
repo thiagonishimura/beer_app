@@ -88,7 +88,7 @@ class BeerAleContent extends StatelessWidget {
                   tileColor: Theme.of(context).colorScheme.secondary,
                   leading: Positioned(
                     child: Image.asset(
-                      'assets/aparencia.png',
+                      'assets/weiss.png',
                       height: 50,
                     ),
                   ),
@@ -117,12 +117,70 @@ class BeerAleContent extends StatelessWidget {
                   tileColor: Theme.of(context).colorScheme.secondary,
                   leading: Positioned(
                     child: Image.asset(
-                      'assets/aparencia.png',
+                      'assets/apa.png',
                       height: 50,
                     ),
                   ),
                   title: Text(
                     'Pale Ale',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      color: Theme.of(context).colorScheme.primary,
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  onTap: () {
+                    Navigator.of(context).pushNamed(
+                      AppRoutes.paleAleContent,
+                    );
+                  },
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.all(8.0),
+                child: ListTile(
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  tileColor: Theme.of(context).colorScheme.secondary,
+                  leading: Positioned(
+                    child: Image.asset(
+                      'assets/ipa.png',
+                      height: 50,
+                    ),
+                  ),
+                  title: Text(
+                    'India Pale Ale (IPA)',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      color: Theme.of(context).colorScheme.primary,
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  onTap: () {
+                    Navigator.of(context).pushNamed(
+                      AppRoutes.paleAleContent,
+                    );
+                  },
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.all(8.0),
+                child: ListTile(
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  tileColor: Theme.of(context).colorScheme.secondary,
+                  leading: Positioned(
+                    child: Image.asset(
+                      'assets/ipa.png',
+                      height: 50,
+                    ),
+                  ),
+                  title: Text(
+                    'Amber Ale',
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       color: Theme.of(context).colorScheme.primary,

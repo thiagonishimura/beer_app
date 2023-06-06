@@ -62,7 +62,7 @@ class PaleAleContent extends StatelessWidget {
                       ),
                     ),
                     title: Text(
-                      'Cervejas IPA (India Pale Ale)',
+                      'India Pale Ale (IPA)',
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: Theme.of(context).colorScheme.primary,
@@ -90,12 +90,12 @@ class PaleAleContent extends StatelessWidget {
                     tileColor: Theme.of(context).colorScheme.secondary,
                     leading: Positioned(
                       child: Image.asset(
-                        'assets/schornstein_weiss.png',
+                        'assets/apa.png',
                         height: 50,
                       ),
                     ),
                     title: Text(
-                      'Schornstein Weiss',
+                      'American Pale Ale (APA)',
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: Theme.of(context).colorScheme.primary,
@@ -123,12 +123,78 @@ class PaleAleContent extends StatelessWidget {
                     tileColor: Theme.of(context).colorScheme.secondary,
                     leading: Positioned(
                       child: Image.asset(
-                        'assets/heilige_weissbier.png',
+                        'assets/english-ipa.png',
                         height: 50,
                       ),
                     ),
                     title: Text(
-                      'Heilige Weissbier',
+                      'English Pale Ale',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        color: Theme.of(context).colorScheme.primary,
+                        fontSize: 20,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    onTap: () {
+                      Navigator.of(context).pushNamed(
+                        AppRoutes.heiligeWeissbier,
+                      );
+                    },
+                  ),
+                ),
+                Padding(
+                  padding: const EdgeInsets.only(
+                    top: 5,
+                    left: 8,
+                    right: 8,
+                  ),
+                  child: ListTile(
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    tileColor: Theme.of(context).colorScheme.secondary,
+                    leading: Positioned(
+                      child: Image.asset(
+                        'assets/belgian-pale-ale.png',
+                        height: 50,
+                      ),
+                    ),
+                    title: Text(
+                      'Belgian Pale Ale',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        color: Theme.of(context).colorScheme.primary,
+                        fontSize: 20,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    onTap: () {
+                      Navigator.of(context).pushNamed(
+                        AppRoutes.heiligeWeissbier,
+                      );
+                    },
+                  ),
+                ),
+                Padding(
+                  padding: const EdgeInsets.only(
+                    top: 5,
+                    left: 8,
+                    right: 8,
+                  ),
+                  child: ListTile(
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    tileColor: Theme.of(context).colorScheme.secondary,
+                    leading: Positioned(
+                      child: Image.asset(
+                        'assets/belgian-blond-ale.png',
+                        height: 50,
+                      ),
+                    ),
+                    title: Text(
+                      'Belgian Blond Ale',
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: Theme.of(context).colorScheme.primary,

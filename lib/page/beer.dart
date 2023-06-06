@@ -15,9 +15,9 @@ class _BeerState extends State<Beer> {
       body: SingleChildScrollView(
         child: Container(
           padding: const EdgeInsets.all(10),
-          child: Center(
+          child: const Center(
             child: Column(
-              children: const [
+              children: [
                 BeerContent(),
               ],
             ),

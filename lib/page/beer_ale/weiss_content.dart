@@ -12,7 +12,7 @@ class WeissContent extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Wheat Beer ou Weiss'),
+        title: const Text('Wheat Beer ou Weiss'),
         centerTitle: true,
       ),
       body: SingleChildScrollView(
@@ -90,7 +90,7 @@ class WeissContent extends StatelessWidget {
                     tileColor: Theme.of(context).colorScheme.secondary,
                     leading: Positioned(
                       child: Image.asset(
-                        'assets/aparencia.png',
+                        'assets/schornstein_weiss.png',
                         height: 50,
                       ),
                     ),
@@ -105,7 +105,7 @@ class WeissContent extends StatelessWidget {
                     ),
                     onTap: () {
                       Navigator.of(context).pushNamed(
-                        AppRoutes.dadoBierWeiss,
+                        AppRoutes.schornsteinWeiss,
                       );
                     },
                   ),

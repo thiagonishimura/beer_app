@@ -10,4 +10,5 @@ class AppRoutes {
   static const beerLambicPage = '/beer-lambic-page';
   static const weissContent = '/ale/weiss';
   static const dadoBierWeiss = '/ale/weiss/dado-bier-weiss';
+  static const schornsteinWeiss = '/ale/weiss/schornstein-weiss';
 }

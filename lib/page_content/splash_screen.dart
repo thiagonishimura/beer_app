@@ -1,5 +1,4 @@
 import 'package:beer_app/layout_page.dart';
-import 'package:beer_app/page/home.dart';
 import 'package:flutter/material.dart';
 import 'package:lottie/lottie.dart';
 

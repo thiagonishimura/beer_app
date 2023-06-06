@@ -1,6 +1,7 @@
 import 'package:beer_app/layout_page.dart';
 import 'package:beer_app/page/beer.dart';
 import 'package:beer_app/page/beer_ale/weiss/dado_bier_weiss.dart';
+import 'package:beer_app/page/beer_ale/weiss/schornstein_weiss.dart';
 import 'package:beer_app/page/beer_ale/weiss_content.dart';
 import 'package:beer_app/page/beer_ale_page.dart';
 import 'package:beer_app/page/beer_lager_page.dart';
@@ -42,19 +43,8 @@ class MainApp extends StatelessWidget {
         AppRoutes.beerLambicPage: (ctx) => const BeerLambicPage(),
         AppRoutes.weissContent: (ctx) => const WeissContent(),
         AppRoutes.dadoBierWeiss: (ctx) => const DadoBierWeiss(),
+        AppRoutes.schornsteinWeiss: (ctx) => const SchornsteinWeiss(),
       },
     );
-  }
-}
-
-class HexColor extends Color {
-  HexColor(final String hexColor) : super(_getColorFromHex(hexColor));
-
-  static int _getColorFromHex(String hexColor) {
-    hexColor = hexColor.toUpperCase().replaceAll('#', '');
-    if (hexColor.length == 6) {
-      hexColor = 'FF' + hexColor;
-    }
-    return int.parse(hexColor, radix: 16);
   }
 }

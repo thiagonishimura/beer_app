@@ -86,11 +86,9 @@ class BeerAleContent extends StatelessWidget {
                     borderRadius: BorderRadius.circular(10),
                   ),
                   tileColor: Theme.of(context).colorScheme.secondary,
-                  leading: Positioned(
-                    child: Image.asset(
-                      'assets/weiss.png',
-                      height: 50,
-                    ),
+                  leading: Image.asset(
+                    'assets/weiss.png',
+                    height: 50,
                   ),
                   title: Text(
                     'Wheat Beer ou Weiss',
@@ -115,11 +113,9 @@ class BeerAleContent extends StatelessWidget {
                     borderRadius: BorderRadius.circular(10),
                   ),
                   tileColor: Theme.of(context).colorScheme.secondary,
-                  leading: Positioned(
-                    child: Image.asset(
-                      'assets/apa.png',
-                      height: 50,
-                    ),
+                  leading: Image.asset(
+                    'assets/apa.png',
+                    height: 50,
                   ),
                   title: Text(
                     'Pale Ale',
@@ -144,11 +140,9 @@ class BeerAleContent extends StatelessWidget {
                     borderRadius: BorderRadius.circular(10),
                   ),
                   tileColor: Theme.of(context).colorScheme.secondary,
-                  leading: Positioned(
-                    child: Image.asset(
-                      'assets/ipa.png',
-                      height: 50,
-                    ),
+                  leading: Image.asset(
+                    'assets/ipa.png',
+                    height: 50,
                   ),
                   title: Text(
                     'India Pale Ale (IPA)',
@@ -173,11 +167,9 @@ class BeerAleContent extends StatelessWidget {
                     borderRadius: BorderRadius.circular(10),
                   ),
                   tileColor: Theme.of(context).colorScheme.secondary,
-                  leading: Positioned(
-                    child: Image.asset(
-                      'assets/ipa.png',
-                      height: 50,
-                    ),
+                  leading: Image.asset(
+                    'assets/ipa.png',
+                    height: 50,
                   ),
                   title: Text(
                     'Amber Ale',

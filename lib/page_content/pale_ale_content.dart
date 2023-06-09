@@ -72,7 +72,7 @@ class PaleAleContent extends StatelessWidget {
                     ),
                     onTap: () {
                       Navigator.of(context).pushNamed(
-                        AppRoutes.dadoBierWeiss,
+                        AppRoutes.indiaPaleAleContent,
                       );
                     },
                   ),

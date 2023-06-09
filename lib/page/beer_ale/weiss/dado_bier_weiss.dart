@@ -1,4 +1,4 @@
-import 'package:beer_app/model/model_beer_ale/dado_beer_weiss_data.dart';
+import 'package:beer_app/model/model_beer_ale/weiss/dado_beer_weiss_data.dart';
 import 'package:flutter/material.dart';
 import 'package:percent_indicator/linear_percent_indicator.dart';
 

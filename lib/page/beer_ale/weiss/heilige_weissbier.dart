@@ -1,4 +1,4 @@
-import 'package:beer_app/model/model_beer_ale/heilige_weissbier_data.dart';
+import 'package:beer_app/model/model_beer_ale/weiss/heilige_weissbier_data.dart';
 import 'package:flutter/material.dart';
 import 'package:percent_indicator/linear_percent_indicator.dart';
 

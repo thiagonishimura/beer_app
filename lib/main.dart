@@ -3,6 +3,7 @@ import 'package:beer_app/page/beer.dart';
 import 'package:beer_app/page/beer_ale/weiss/dado_bier_weiss.dart';
 import 'package:beer_app/page/beer_ale/weiss/schornstein_weiss.dart';
 import 'package:beer_app/page_content/pale_ale_content.dart';
+import 'package:beer_app/page_content/pale_ale_group/india_pale_ale_content.dart';
 import 'package:beer_app/page_content/weiss_content.dart';
 import 'package:beer_app/page/beer_ale_page.dart';
 import 'package:beer_app/page/beer_lager_page.dart';
@@ -14,6 +15,7 @@ import 'package:beer_app/page_content/splash_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:beer_app/utils/app_routes.dart';
 
+import 'page/beer_ale/pale_ale/India/baden_baden_ipa.dart';
 import 'page/beer_ale/weiss/heilige_weissbier.dart';
 
 void main() {
@@ -53,6 +55,9 @@ class MainApp extends StatelessWidget {
         AppRoutes.heiligeWeissbier: (ctx) => const HeiligeWeissbier(),
         //paginas Pale Ale
         AppRoutes.paleAleContent: (ctx) => const PaleAleContent(),
+        AppRoutes.indiaPaleAleContent: (ctx) => const IndiaPaleAleContent(),
+        //paginas India Pale Ale IPA
+        AppRoutes.badenBadenIpa: (ctx) => const BadenBadenIpa(),
       },
     );
   }

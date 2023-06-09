@@ -51,8 +51,11 @@ flutter:
 
     - assets/weiss.png
     - assets/heilige_weissbier.png
+
     - assets/ipa.png
     - assets/apa.png
     - assets/english-ipa.png
     - assets/belgian-pale-ale.png
     - assets/belgian-blond-ale.png
+
+    - assets/baden-baden-ipa.png

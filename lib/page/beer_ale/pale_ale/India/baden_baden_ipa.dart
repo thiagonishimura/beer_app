@@ -1,12 +1,12 @@
-import 'package:beer_app/model/model_beer_ale/dado_beer_weiss_data.dart';
+import 'package:beer_app/model/model_beer_ale/pale_ale/india_pale_ale/baden_baden_ipa_data.dart';
 import 'package:flutter/material.dart';
 import 'package:percent_indicator/linear_percent_indicator.dart';
 
-DadoBeerWeissData beer = DadoBeerWeissData();
+BadenBadenIpaData beer = BadenBadenIpaData();
 
-class DadoBierWeiss extends StatelessWidget {
+class BadenBadenIpa extends StatelessWidget {
   final Animation<double>? animation;
-  const DadoBierWeiss({super.key, this.animation});
+  const BadenBadenIpa({super.key, this.animation});
 
   @override
   Widget build(BuildContext context) {
@@ -40,7 +40,7 @@ class DadoBierWeiss extends StatelessWidget {
                 elevation: 8,
                 child: SizedBox(
                   width: 400,
-                  height: 430,
+                  height: 445,
                   child: Padding(
                     padding: const EdgeInsets.all(10),
                     child: Column(
@@ -132,7 +132,7 @@ class Coloracao extends StatelessWidget {
                     lineHeight: 20.0,
                     percent: 1,
                     backgroundColor: Colors.grey,
-                    progressColor: Colors.amber,
+                    progressColor: Colors.amber.shade800,
                     animation: true,
                     barRadius: const Radius.circular(50),
                   ),
@@ -409,7 +409,7 @@ class Harmonizacao extends StatelessWidget {
     return Card(
       color: Colors.white,
       child: SizedBox(
-        height: 40,
+        height: 55,
         width: double.infinity,
         child: Row(
           children: [
@@ -442,11 +442,9 @@ class Harmonizacao extends StatelessWidget {
                 ],
               ),
             ),
-            Center(
-              child: Text(
-                beer.harmonizacao,
-                textAlign: TextAlign.center,
-              ),
+            Text(
+              beer.harmonizacao,
+              textAlign: TextAlign.center,
             ),
           ],
         ),

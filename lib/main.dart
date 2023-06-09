@@ -16,6 +16,7 @@ import 'package:flutter/material.dart';
 import 'package:beer_app/utils/app_routes.dart';
 
 import 'page/beer_ale/pale_ale/India/baden_baden_ipa.dart';
+import 'page/beer_ale/pale_ale/India/roleta_russa_ipa.dart';
 import 'page/beer_ale/weiss/heilige_weissbier.dart';
 
 void main() {
@@ -58,6 +59,7 @@ class MainApp extends StatelessWidget {
         AppRoutes.indiaPaleAleContent: (ctx) => const IndiaPaleAleContent(),
         //paginas India Pale Ale IPA
         AppRoutes.badenBadenIpa: (ctx) => const BadenBadenIpa(),
+        AppRoutes.roletaRussaIpa: (ctx) => const RoletaRussaIpa(),
       },
     );
   }

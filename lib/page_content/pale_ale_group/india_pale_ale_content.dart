@@ -90,12 +90,12 @@ class IndiaPaleAleContent extends StatelessWidget {
                     tileColor: Theme.of(context).colorScheme.secondary,
                     leading: Positioned(
                       child: Image.asset(
-                        'assets/apa.png',
+                        'assets/roleta-russa-ipa.png',
                         height: 50,
                       ),
                     ),
                     title: Text(
-                      'American Pale Ale (APA)',
+                      'Roleta Russa IPA',
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: Theme.of(context).colorScheme.primary,
@@ -105,7 +105,7 @@ class IndiaPaleAleContent extends StatelessWidget {
                     ),
                     onTap: () {
                       Navigator.of(context).pushNamed(
-                        AppRoutes.schornsteinWeiss,
+                        AppRoutes.roletaRussaIpa,
                       );
                     },
                   ),

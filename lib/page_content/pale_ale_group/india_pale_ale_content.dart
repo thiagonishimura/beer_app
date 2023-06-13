@@ -123,12 +123,12 @@ class IndiaPaleAleContent extends StatelessWidget {
                     tileColor: Theme.of(context).colorScheme.secondary,
                     leading: Positioned(
                       child: Image.asset(
-                        'assets/english-ipa.png',
+                        'assets/schornstein-ipa.png',
                         height: 50,
                       ),
                     ),
                     title: Text(
-                      'English Pale Ale',
+                      'Schornstein IPA',
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: Theme.of(context).colorScheme.primary,
@@ -138,7 +138,7 @@ class IndiaPaleAleContent extends StatelessWidget {
                     ),
                     onTap: () {
                       Navigator.of(context).pushNamed(
-                        AppRoutes.heiligeWeissbier,
+                        AppRoutes.schornsteinIpa,
                       );
                     },
                   ),

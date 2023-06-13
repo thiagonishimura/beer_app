@@ -1,5 +1,6 @@
 import 'package:beer_app/layout_page.dart';
 import 'package:beer_app/page/beer.dart';
+import 'package:beer_app/page/beer_ale/pale_ale/India/schornstein_ipa.dart';
 import 'package:beer_app/page/beer_ale/weiss/dado_bier_weiss.dart';
 import 'package:beer_app/page/beer_ale/weiss/schornstein_weiss.dart';
 import 'package:beer_app/page_content/pale_ale_content.dart';
@@ -60,6 +61,7 @@ class MainApp extends StatelessWidget {
         //paginas India Pale Ale IPA
         AppRoutes.badenBadenIpa: (ctx) => const BadenBadenIpa(),
         AppRoutes.roletaRussaIpa: (ctx) => const RoletaRussaIpa(),
+        AppRoutes.schornsteinIpa: (ctx) => const SchornsteinIpa(),
       },
     );
   }

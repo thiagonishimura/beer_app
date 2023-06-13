@@ -26,7 +26,7 @@ class RoletaRussaIpaData {
     this.temperaturaIdelIcon = 'assets/temperatura.png',
     this.amargor = 'Alto',
     this.amargorIcon = 'assets/amargor.png',
-    this.aparencia = 'Translúcida',
+    this.aparencia = 'Turva',
     this.aparenciaIcon = 'assets/aparencia.png',
     this.aromas = 'Notas frutadas e cítricas',
     this.aromasIcon = 'assets/aroma.png',

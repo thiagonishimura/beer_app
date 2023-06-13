@@ -13,6 +13,7 @@ dependencies:
   full_screen_image: ^2.0.0
   lottie: ^2.3.2
   percent_indicator: ^4.2.3
+  step_progress_indicator: ^1.0.2
 
 dev_dependencies:
   flutter_test:
@@ -38,8 +39,6 @@ flutter:
     - assets/harmonyPage02.jpg
     - assets/top_10_brasil.jpg
     - lib/json/splash_screen.json
-    - assets/DadoBierWeiss.png
-    - assets/schornstein_weiss.png
     
     - assets/cor.png
     - assets/temperatura.png
@@ -49,14 +48,17 @@ flutter:
     - assets/teorAlcoolico.png
     - assets/harmonizacao.png
 
-    - assets/weiss.png
-    - assets/heilige_weissbier.png
-
-    - assets/ipa.png
     - assets/apa.png
     - assets/english-ipa.png
     - assets/belgian-pale-ale.png
     - assets/belgian-blond-ale.png
-
+    #weiss
+    - assets/weiss.png
+    - assets/DadoBierWeiss.png
+    - assets/schornstein_weiss.png
+    - assets/heilige_weissbier.png
+    #india Pale Ale
+    - assets/ipa.png
     - assets/baden-baden-ipa.png
     - assets/roleta-russa-ipa.png
+    - assets/schornstein-ipa.png

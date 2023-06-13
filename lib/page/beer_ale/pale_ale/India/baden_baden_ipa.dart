@@ -1,6 +1,7 @@
 import 'package:beer_app/model/model_beer_ale/pale_ale/india_pale_ale/baden_baden_ipa_data.dart';
 import 'package:flutter/material.dart';
 import 'package:percent_indicator/linear_percent_indicator.dart';
+import 'package:step_progress_indicator/step_progress_indicator.dart';
 
 BadenBadenIpaData beer = BadenBadenIpaData();
 
@@ -240,6 +241,17 @@ class Amargor extends StatelessWidget {
                   ),
                 ],
               ),
+            ),
+            const SizedBox(width: 20),
+            StepProgressIndicator(
+              totalSteps: 10,
+              currentStep: 1,
+              size: 12,
+              padding: 1,
+              selectedSize: 15,
+              selectedColor: Colors.green.shade700,
+              unselectedColor: Colors.grey.shade300,
+              roundedEdges: const Radius.circular(10),
             ),
           ],
         ),

@@ -21,4 +21,5 @@ class AppRoutes {
   static const indiaPaleAleContent = '/ale/pale-ale/india-pale-ale';
   static const badenBadenIpa = '/ale/pale-ale/india-pale-ale/baden-baden-ipa';
   static const roletaRussaIpa = '/ale/pale-ale/india-pale-ale/roleta-russa-ipa';
+  static const schornsteinIpa = '/ale/pale-ale/india-pale-ale/schornstein-ipa';
 }

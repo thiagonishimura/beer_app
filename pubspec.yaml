@@ -62,3 +62,7 @@ flutter:
     - assets/baden-baden-ipa.png
     - assets/roleta-russa-ipa.png
     - assets/schornstein-ipa.png
+     #american Pale Ale
+    - assets/roleta-russa-apa.png
+    - assets/leopoldina-apa.png
+    - assets/hocus-pocus-apa.png

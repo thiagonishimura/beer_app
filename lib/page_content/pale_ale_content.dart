@@ -105,7 +105,7 @@ class PaleAleContent extends StatelessWidget {
                     ),
                     onTap: () {
                       Navigator.of(context).pushNamed(
-                        AppRoutes.schornsteinWeiss,
+                        AppRoutes.americanPaleAleContent,
                       );
                     },
                   ),

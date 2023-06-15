@@ -22,4 +22,11 @@ class AppRoutes {
   static const badenBadenIpa = '/ale/pale-ale/india-pale-ale/baden-baden-ipa';
   static const roletaRussaIpa = '/ale/pale-ale/india-pale-ale/roleta-russa-ipa';
   static const schornsteinIpa = '/ale/pale-ale/india-pale-ale/schornstein-ipa';
+
+  static const americanPaleAleContent = '/ale/pale-ale/american-pale-ale';
+  static const roletaRussaApa =
+      '/ale/pale-ale/american-pale-ale/roleta-russa-apa';
+  static const leopoldinaApa = '/ale/pale-ale/american-pale-ale/leopoldina-apa';
+  static const hocuspocusApa =
+      '/ale/pale-ale/american-pale-ale/hocus-pocus-apa';
 }

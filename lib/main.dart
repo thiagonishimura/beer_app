@@ -1,6 +1,8 @@
 import 'package:beer_app/layout_page.dart';
 import 'package:beer_app/page/beer.dart';
 import 'package:beer_app/page/beer_ale/pale_ale/India/schornstein_ipa.dart';
+import 'package:beer_app/page/beer_ale/pale_ale/american/leopoldina_apa.dart';
+import 'package:beer_app/page/beer_ale/pale_ale/american/roleta_russa_apa.dart';
 import 'package:beer_app/page/beer_ale/weiss/dado_bier_weiss.dart';
 import 'package:beer_app/page/beer_ale/weiss/schornstein_weiss.dart';
 import 'package:beer_app/page_content/pale_ale_content.dart';
@@ -19,6 +21,7 @@ import 'package:beer_app/utils/app_routes.dart';
 import 'page/beer_ale/pale_ale/India/baden_baden_ipa.dart';
 import 'page/beer_ale/pale_ale/India/roleta_russa_ipa.dart';
 import 'page/beer_ale/weiss/heilige_weissbier.dart';
+import 'page_content/pale_ale_group/american_pale_ale_content.dart';
 
 void main() {
   runApp(const MainApp());
@@ -57,11 +60,17 @@ class MainApp extends StatelessWidget {
         AppRoutes.heiligeWeissbier: (ctx) => const HeiligeWeissbier(),
         //paginas Pale Ale
         AppRoutes.paleAleContent: (ctx) => const PaleAleContent(),
-        AppRoutes.indiaPaleAleContent: (ctx) => const IndiaPaleAleContent(),
         //paginas India Pale Ale IPA
+        AppRoutes.indiaPaleAleContent: (ctx) => const IndiaPaleAleContent(),
         AppRoutes.badenBadenIpa: (ctx) => const BadenBadenIpa(),
         AppRoutes.roletaRussaIpa: (ctx) => const RoletaRussaIpa(),
         AppRoutes.schornsteinIpa: (ctx) => const SchornsteinIpa(),
+        //paginas American Pale Ale IPA
+        AppRoutes.americanPaleAleContent: (ctx) =>
+            const AmericanPaleAleContent(),
+        AppRoutes.roletaRussaApa: (ctx) => const RoletaRussaApa(),
+        AppRoutes.leopoldinaApa: (ctx) => const LeopoldinaApa(),
+        // AppRoutes.schornsteinIpa: (ctx) => const SchornsteinIpa(),
       },
     );
   }

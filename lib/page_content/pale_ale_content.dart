@@ -138,7 +138,7 @@ class PaleAleContent extends StatelessWidget {
                     ),
                     onTap: () {
                       Navigator.of(context).pushNamed(
-                        AppRoutes.heiligeWeissbier,
+                        AppRoutes.englishPaleAleContent,
                       );
                     },
                   ),

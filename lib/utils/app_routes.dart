@@ -29,4 +29,10 @@ class AppRoutes {
   static const leopoldinaApa = '/ale/pale-ale/american-pale-ale/leopoldina-apa';
   static const hocuspocusApa =
       '/ale/pale-ale/american-pale-ale/hocus-pocus-apa';
+
+  static const englishPaleAleContent = '/ale/pale-ale/english-pale-ale';
+  static const morlandOld = '/ale/pale-ale/english-pale-ale/morland-old';
+  static const kostritzer = '/ale/pale-ale/english-pale-ale/kostritzer';
+  // static const hocuspocusApa =
+  //     '/ale/pale-ale/english-pale-ale/hocus-pocus-apa';
 }

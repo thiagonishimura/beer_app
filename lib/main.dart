@@ -4,9 +4,12 @@ import 'package:beer_app/page/beer_ale/pale_ale/India/schornstein_ipa.dart';
 import 'package:beer_app/page/beer_ale/pale_ale/american/hocus_pocus_apa.dart';
 import 'package:beer_app/page/beer_ale/pale_ale/american/leopoldina_apa.dart';
 import 'package:beer_app/page/beer_ale/pale_ale/american/roleta_russa_apa.dart';
+import 'package:beer_app/page/beer_ale/pale_ale/english/kostritzer.dart';
+import 'package:beer_app/page/beer_ale/pale_ale/english/morland_old.dart';
 import 'package:beer_app/page/beer_ale/weiss/dado_bier_weiss.dart';
 import 'package:beer_app/page/beer_ale/weiss/schornstein_weiss.dart';
 import 'package:beer_app/page_content/pale_ale_content.dart';
+import 'package:beer_app/page_content/pale_ale_group/english_pale_ale_content.dart';
 import 'package:beer_app/page_content/pale_ale_group/india_pale_ale_content.dart';
 import 'package:beer_app/page_content/weiss_content.dart';
 import 'package:beer_app/page/beer_ale_page.dart';
@@ -72,6 +75,10 @@ class MainApp extends StatelessWidget {
         AppRoutes.roletaRussaApa: (ctx) => const RoletaRussaApa(),
         AppRoutes.leopoldinaApa: (ctx) => const LeopoldinaApa(),
         AppRoutes.hocuspocusApa: (ctx) => const HocusPocusApa(),
+        //paginas English Pale Ale IPA
+        AppRoutes.englishPaleAleContent: (ctx) => const EnglishPaleAleContent(),
+        AppRoutes.morlandOld: (ctx) => const MorlandOld(),
+        AppRoutes.kostritzer: (ctx) => const Kostritzer(),
       },
     );
   }

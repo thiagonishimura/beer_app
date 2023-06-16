@@ -145,7 +145,7 @@ class BeerAleContent extends StatelessWidget {
                     height: 50,
                   ),
                   title: Text(
-                    'India Pale Ale (IPA)',
+                    'Amber Ale',
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       color: Theme.of(context).colorScheme.primary,

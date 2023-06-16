@@ -1,4 +1,4 @@
-class SchornsteinIpaData {
+class HocusPocusApaData {
   String nome;
   String urlImagem;
 
@@ -17,23 +17,22 @@ class SchornsteinIpaData {
   String harmonizacao;
   String harmonizacaoIcon;
 
-  SchornsteinIpaData({
-    this.nome = 'Schornstein Ipa',
-    this.urlImagem = 'assets/schornstein-ipa.png',
-    this.coloracao = 'Âmbar',
+  HocusPocusApaData({
+    this.nome = 'Hocus Pocus Apa',
+    this.urlImagem = 'assets/hocus-pocus-apa.png',
+    this.coloracao = 'Dourada',
     this.coloracaoIcon = 'assets/cor.png',
-    this.temperaturaIdel = '4 a 8°C',
+    this.temperaturaIdel = '5 a 7°C',
     this.temperaturaIdelIcon = 'assets/temperatura.png',
-    this.amargor = 'Alto',
+    this.amargor = 'Moderada',
     this.amargorIcon = 'assets/amargor.png',
-    this.aparencia = 'Brilhante',
+    this.aparencia = 'Levemente turva',
     this.aparenciaIcon = 'assets/aparencia.png',
-    this.aromas = 'Notas cítricas, florais e\ncondimentadas',
+    this.aromas = 'Notas frutadas, cítricas, e\nresinosas',
     this.aromasIcon = 'assets/aroma.png',
-    this.teorAlcoolico = '6,5%',
+    this.teorAlcoolico = '5,2%',
     this.teorAlcoolicoIcon = 'assets/teorAlcoolico.png',
-    this.harmonizacao =
-        'Pizza de calabresa,\nqueijo gorgonzola e\ncarnes grelhadas',
+    this.harmonizacao = 'Nenhuma informação',
     this.harmonizacaoIcon = 'assets/harmonizacao.png',
   });
 }

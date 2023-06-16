@@ -1,6 +1,7 @@
 import 'package:beer_app/layout_page.dart';
 import 'package:beer_app/page/beer.dart';
 import 'package:beer_app/page/beer_ale/pale_ale/India/schornstein_ipa.dart';
+import 'package:beer_app/page/beer_ale/pale_ale/american/hocus_pocus_apa.dart';
 import 'package:beer_app/page/beer_ale/pale_ale/american/leopoldina_apa.dart';
 import 'package:beer_app/page/beer_ale/pale_ale/american/roleta_russa_apa.dart';
 import 'package:beer_app/page/beer_ale/weiss/dado_bier_weiss.dart';
@@ -70,7 +71,7 @@ class MainApp extends StatelessWidget {
             const AmericanPaleAleContent(),
         AppRoutes.roletaRussaApa: (ctx) => const RoletaRussaApa(),
         AppRoutes.leopoldinaApa: (ctx) => const LeopoldinaApa(),
-        // AppRoutes.schornsteinIpa: (ctx) => const SchornsteinIpa(),
+        AppRoutes.hocuspocusApa: (ctx) => const HocusPocusApa(),
       },
     );
   }

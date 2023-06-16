@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="br.com.nisimura.thiago.beer_app">
    <application
-        android:label="beer_app"
+        android:label="Sommelier de Boteco"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

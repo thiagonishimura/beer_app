@@ -123,7 +123,7 @@ class AmericanPaleAleContent extends StatelessWidget {
                     tileColor: Theme.of(context).colorScheme.secondary,
                     leading: Positioned(
                       child: Image.asset(
-                        'assets/schornstein-ipa.png',
+                        'assets/hocus-pocus-apa.png',
                         height: 50,
                       ),
                     ),
@@ -138,7 +138,7 @@ class AmericanPaleAleContent extends StatelessWidget {
                     ),
                     onTap: () {
                       Navigator.of(context).pushNamed(
-                        AppRoutes.schornsteinIpa,
+                        AppRoutes.hocuspocusApa,
                       );
                     },
                   ),

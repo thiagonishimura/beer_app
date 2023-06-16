@@ -1,13 +1,13 @@
-import 'package:beer_app/model/model_beer_ale/pale_ale/india_pale_ale/schornstein_ipa_data.dart';
+import 'package:beer_app/model/model_beer_ale/pale_ale/american/hocus_pocus_apa_data.dart';
 import 'package:flutter/material.dart';
 import 'package:percent_indicator/linear_percent_indicator.dart';
 import 'package:step_progress_indicator/step_progress_indicator.dart';
 
-SchornsteinIpaData beer = SchornsteinIpaData();
+HocusPocusApaData beer = HocusPocusApaData();
 
-class SchornsteinIpa extends StatelessWidget {
+class HocusPocusApa extends StatelessWidget {
   final Animation<double>? animation;
-  const SchornsteinIpa({super.key, this.animation});
+  const HocusPocusApa({super.key, this.animation});
 
   @override
   Widget build(BuildContext context) {
@@ -133,7 +133,7 @@ class Coloracao extends StatelessWidget {
                     lineHeight: 20.0,
                     percent: 1,
                     backgroundColor: Colors.grey,
-                    progressColor: Colors.amber,
+                    progressColor: Colors.amber.shade700,
                     animation: true,
                     barRadius: const Radius.circular(50),
                   ),
@@ -245,7 +245,7 @@ class Amargor extends StatelessWidget {
             const SizedBox(width: 20),
             StepProgressIndicator(
               totalSteps: 10,
-              currentStep: 9,
+              currentStep: 5,
               size: 12,
               padding: 1,
               selectedSize: 15,
